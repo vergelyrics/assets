@@ -1,1 +1,1 @@
-.js .translation span.VET{display:block;margin-bottom:calc(var(--vl-spacing) * 4)}.js .translation span.VET::before{transition:color .3s ease-in-out;color:var(--vl-black-2)}
+.js.mobile body{padding-top:0!important} .js .translation span.VET{display:block;margin-bottom:calc(var(--vl-spacing) * 4)}.js .translation span.VET::before{transition:color .3s ease-in-out;color:var(--vl-black-2)}
